@@ -356,6 +356,28 @@ body.home .backb{display:none}
 .scale{position:relative;height:12px;border-radius:9px;background:var(--p3);margin-top:16px;overflow:visible}.scale em{display:block;height:100%;border-radius:9px;transition:width .8s}.scale i{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--gold)}.scale i::after{content:"pass";position:absolute;top:-18px;left:-12px;font-size:11px;color:var(--gold);font-style:normal}
 @media(max-width:520px){.xpc i{display:none}.xpc{padding:0 10px}.brand{font-size:17px;gap:6px}.brand svg{width:26px;height:26px}.top .wrap{gap:8px}.tools{gap:6px}}
 </style>
+<style>
+/* density pass: comfortable at 100% zoom on laptops */
+body{font-size:15.5px;line-height:1.75}
+.wrap{max-width:1280px}
+.band{padding-block:clamp(22px,3vw,44px)}
+h1{font-size:clamp(28px,3.6vw,42px)}h2{font-size:clamp(21px,2.3vw,27px)}h3{font-size:17px}
+.hero2{min-height:0}.h2g{padding-block:44px 40px;gap:32px}
+.hcopy h1{font-size:clamp(30px,3.8vw,46px);line-height:1.2;margin:12px 0 14px}.hcopy .lead{font-size:16px;margin-bottom:20px}
+.hstats{margin-top:22px;gap:24px}.hstats div{font-size:24px}
+.card{padding:18px;border-radius:18px}.track{padding:20px}.track .big{font-size:clamp(34px,4.6vw,50px)}
+.btn{min-height:42px;padding:0 17px;font-size:14.5px;border-radius:12px}.btn.sm{min-height:36px;padding:0 12px;font-size:13.5px}
+.top .wrap{min-height:58px}.nav a,.ddb{font-size:14.5px;padding:8px 11px;min-height:40px}.sbtn,.fbtn,.xpc{height:40px}
+.glass{padding:18px;border-radius:20px}.rring{width:56px;height:56px;font-size:14px}.rrow{padding:10px}
+.stat{font-size:26px}.cd{font-size:clamp(30px,4vw,42px)}
+.les{gap:28px}.body .txt{max-width:70ch}.fig{padding:10px;margin:18px 0}
+.qtext{font-size:17px}.opt{padding:12px 14px;font-size:15.5px;min-height:48px}
+.sec-h{margin-bottom:14px}.ana{padding:16px 18px}.kod{min-height:130px;padding:16px}.kod .kq{font-size:17.5px}
+details.svc>summary{font-size:17px;padding:14px 16px}
+.lico{width:44px;height:44px}.lico svg{width:24px;height:24px}
+.fci{height:270px}.big2{font-size:clamp(22px,3vw,28px)}
+@media(min-width:1100px){html{zoom:.92}}
+</style>
 <script>{
 /* ---------- diagram kit ---------- */
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
